@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { projects } from '../data/projects';
-import { Github, ExternalLink, ChevronRight, X, Cpu, Sparkles, CheckCircle2, Shield, Layers, Terminal, AlertTriangle, Activity, Disc3 } from 'lucide-react';
+import { Github, ExternalLink, ChevronRight, X, CheckCircle2, Layers, Cpu, UserCheck, BookOpen, Terminal, Sparkles, Activity } from 'lucide-react';
 import { audioSystem } from '../utils/audioSystem';
 
 export default function Projects() {
@@ -18,28 +18,25 @@ export default function Projects() {
   };
 
   return (
-    <section id="projects" className="py-28 px-4 sm:px-6 lg:px-8 relative bg-[#05080D] overflow-hidden">
-      {/* GIANT OVERSIZED BACKGROUND TYPOGRAPHY: "ENGINEERING IN MOTION" */}
-      <div className="absolute top-1/4 left-0 w-full select-none pointer-events-none z-0 overflow-hidden flex flex-col items-center opacity-10">
-        <span className="font-condensed text-[16vw] leading-none text-outline-strong tracking-tighter whitespace-nowrap">
-          ENGINEERING
-        </span>
-        <span className="font-condensed text-[16vw] leading-none text-outline-subtle tracking-tight whitespace-nowrap -mt-6">
-          IN MOTION
+    <section id="projects" className="py-24 px-4 sm:px-6 lg:px-8 relative bg-[#070D18] circuit-grid overflow-hidden">
+      {/* Background Typography */}
+      <div className="absolute top-1/2 left-0 -translate-y-1/2 w-full select-none pointer-events-none z-0 overflow-hidden flex justify-center opacity-15">
+        <span className="font-condensed text-[22vw] leading-none text-outline-strong tracking-tighter whitespace-nowrap">
+          PROJECTS
         </span>
       </div>
 
       {/* Ambient Radial Spotlights */}
-      <div className="absolute top-1/3 left-0 w-[500px] h-[500px] bg-[#1769AA]/15 rounded-full blur-3xl pointer-events-none" />
-      <div className="absolute bottom-1/4 right-0 w-[500px] h-[500px] bg-[#00A3E0]/15 rounded-full blur-3xl pointer-events-none" />
+      <div className="absolute top-1/3 left-0 w-[600px] h-[600px] bg-blue-600/20 rounded-full blur-3xl pointer-events-none" />
+      <div className="absolute bottom-1/4 right-0 w-[600px] h-[600px] bg-sky-500/20 rounded-full blur-3xl pointer-events-none" />
 
       <div className="max-w-7xl mx-auto relative z-10">
         
-        {/* Section Header with Masked Kinetic Reveal */}
-        <div className="flex flex-col items-start mb-20">
-          <div className="flex items-center space-x-2 font-mono text-xs text-[#00A3E0] tracking-[0.3em] uppercase mb-3">
-            <span className="w-2 h-0.5 bg-[#00A3E0]" />
-            <span>03 // SHOWCASE VEHICLES</span>
+        {/* Section Header */}
+        <div className="flex flex-col items-start mb-14">
+          <div className="inline-flex items-center space-x-2 px-3.5 py-1.5 rounded-full bg-blue-950/80 border border-sky-400/40 text-xs font-mono text-sky-300 mb-3 shadow-[0_0_15px_rgba(56,189,248,0.2)]">
+            <span className="w-2 h-2 rounded-full bg-sky-400 animate-pulse" />
+            <span className="tracking-widest uppercase font-semibold">CRITERION 4 // 2.5 MARKS</span>
           </div>
 
           <div className="overflow-hidden">
@@ -48,93 +45,140 @@ export default function Projects() {
               whileInView={{ y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
-              className="font-condensed text-5xl sm:text-7xl md:text-8xl font-black text-[#F4F7FA] tracking-tight uppercase"
+              className="font-condensed text-5xl sm:text-7xl font-black text-white tracking-tight uppercase"
             >
-              MY ENGINEERING GARAGE.
+              TECHNICAL PROJECTS.
             </motion.h2>
           </div>
 
-          <p className="text-[#8793A3] text-sm sm:text-base mt-2 font-light">
-            Ideas transformed into functional software.
+          <p className="text-slate-300 text-sm sm:text-base mt-2 font-normal max-w-2xl">
+            Interactive software architectures combining local AI inference, privacy-first developer tools, and real-time platforms.
           </p>
 
-          <div className="w-24 h-1 bg-gradient-to-r from-[#00A3E0] via-[#1769AA] to-[#8FC9F5] mt-4" />
+          <div className="flex h-1.5 w-32 rounded-full overflow-hidden mt-4 shadow-[0_0_12px_rgba(56,189,248,0.5)]">
+            <div className="w-1/3 bg-[#00A3E0]" />
+            <div className="w-1/3 bg-[#1769AA]" />
+            <div className="w-1/3 bg-[#38BDF8]" />
+          </div>
         </div>
 
-        {/* 3 DISTINCT PROJECT SHOWCASE COMPOSITIONS (Not identical cards!) */}
-        <div className="space-y-24">
+        {/* 3 DISTINCT PROJECT SHOWCASE CARDS (MATCHING GHOSTCODE SCREENSHOT) */}
+        <div className="space-y-16">
 
           {/* ============================================================== */}
-          {/* PROJECT 01: FUTURIX — EDITORIAL CAREER SIMULATION CHASSIS */}
+          {/* PROJECT 01: FUTURIX */}
           {/* ============================================================== */}
           {(() => {
             const p = projects[0];
             return (
               <motion.div
-                initial={{ opacity: 0, y: 40 }}
+                initial={{ opacity: 0, y: 35 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
-                transition={{ duration: 0.8 }}
-                className="group relative rounded-3xl bg-gradient-to-br from-[#0B1625]/90 via-[#05080D]/95 to-[#0B1625]/70 border border-[#00A3E0]/30 hover:border-[#00A3E0]/70 transition-all duration-500 overflow-hidden shadow-2xl p-6 sm:p-10 lg:p-12"
+                transition={{ duration: 0.7 }}
+                className="group relative rounded-3xl bg-gradient-to-br from-[#101D33]/95 via-[#0D1728]/95 to-[#101D33]/95 border border-sky-500/30 hover:border-sky-400/70 transition-all duration-300 overflow-hidden shadow-2xl p-6 sm:p-10"
               >
                 {/* Top Racing Stripe Accent */}
-                <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-[#00A3E0] via-[#1769AA] to-[#8FC9F5]" />
+                <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-sky-400 via-blue-600 to-sky-300 shadow-[0_0_15px_rgba(56,189,248,0.5)]" />
 
-                <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
-                  {/* Left Editorial Info */}
-                  <div className="lg:col-span-7">
-                    <div className="flex items-center space-x-3 mb-3">
-                      <span className="font-condensed text-4xl sm:text-5xl font-black text-[#00A3E0] tracking-tighter">
+                <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                  
+                  {/* Left Interactive IDE Terminal Preview */}
+                  <div className="lg:col-span-5 order-2 lg:order-1">
+                    <div className="p-5 rounded-2xl bg-[#080E1A] border border-slate-700/80 font-mono text-xs shadow-2xl relative">
+                      {/* Window Controls */}
+                      <div className="flex items-center justify-between pb-3 border-b border-slate-800 text-[11px] text-slate-300">
+                        <div className="flex space-x-1.5">
+                          <span className="w-2.5 h-2.5 rounded-full bg-red-400/80" />
+                          <span className="w-2.5 h-2.5 rounded-full bg-amber-400/80" />
+                          <span className="w-2.5 h-2.5 rounded-full bg-emerald-400/80" />
+                        </div>
+                        <span className="text-sky-300">futurix_stream_engine.py (Ollama)</span>
+                      </div>
+
+                      {/* Terminal Code Snippet */}
+                      <div className="mt-4 space-y-2 text-[11px] leading-relaxed">
+                        <div className="text-slate-400"># 1. Student Evaluation Input</div>
+                        <div className="text-sky-300">&gt; student.aptitude = ["Math", "AI", "Algorithmic Logic"]</div>
+                        <div className="text-slate-400"># 2. Local Gemma 4 Roadmap Synthesis</div>
+                        <div className="text-emerald-400">+ gemma4.generate_roadmap(milestones=5)</div>
+                        <div className="text-slate-300">✓ Zero Cloud Leakage: 100% Local Storage</div>
+                        <div className="text-sky-400">✓ Local Ollama Port: 11434 Connected</div>
+                      </div>
+
+                      <div className="mt-4 pt-3 border-t border-slate-800 flex items-center justify-between text-[10px] text-slate-400 font-mono">
+                        <span>MODEL: GEMMA 4 (OLLAMA)</span>
+                        <span className="text-sky-300 font-bold">LOCAL SECURE</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  {/* Right Content */}
+                  <div className="lg:col-span-7 order-1 lg:order-2 space-y-4">
+                    <div className="flex flex-wrap items-center gap-2.5">
+                      <span className="font-condensed text-4xl sm:text-5xl font-black text-sky-400 tracking-tighter">
                         {p.number}
                       </span>
-                      <span className="w-1.5 h-1.5 rounded-full bg-white/20" />
-                      <span className="font-mono text-xs px-3 py-1 rounded-full bg-[#00A3E0]/15 text-[#8FC9F5] border border-[#00A3E0]/30">
+                      <span className="w-1.5 h-1.5 rounded-full bg-slate-600" />
+                      <span className="font-mono text-xs px-3 py-1 rounded-full bg-blue-900/40 text-sky-300 border border-sky-400/30 font-semibold">
                         {p.modelCode}
                       </span>
-                      <span className="font-mono text-xs text-[#8793A3] uppercase">
+                      <span className="font-mono text-xs text-slate-400 uppercase">
                         {p.category}
                       </span>
                     </div>
 
-                    <h3 className="font-condensed text-4xl sm:text-6xl font-black text-white uppercase tracking-tight">
+                    <h3 className="font-condensed text-4xl sm:text-5xl font-black text-white uppercase tracking-tight">
                       {p.title}
                     </h3>
-                    <p className="text-sm sm:text-base font-medium text-[#8FC9F5] font-display mt-1">
+                    <p className="text-sm sm:text-base font-semibold text-sky-300 font-display">
                       {p.tagline}
                     </p>
 
-                    <p className="text-xs sm:text-sm text-[#8793A3] mt-5 leading-relaxed font-light max-w-xl">
-                      {p.summary}
+                    <p className="text-sm text-slate-200 leading-relaxed font-normal">
+                      An AI-powered career exploration platform built for students to evaluate academic streams, simulate professions, and build checklist roadmaps using local open-weight Gemma 4 models without commercial advertising bias.
                     </p>
 
                     {/* Features list */}
-                    <div className="mt-6 space-y-2.5">
-                      {p.features.slice(0, 3).map((feat, i) => (
-                        <div key={i} className="flex items-start space-x-2.5 text-xs sm:text-sm text-[#F4F7FA]/90">
-                          <CheckCircle2 size={16} className="text-[#00A3E0] shrink-0 mt-0.5" />
-                          <span>{feat}</span>
-                        </div>
-                      ))}
+                    <div className="space-y-2 pt-1">
+                      <div className="flex items-start space-x-2 text-xs sm:text-sm text-slate-200">
+                        <CheckCircle2 size={16} className="text-sky-400 shrink-0 mt-0.5" />
+                        <span>AI Stream Decision Trees matching subjects and competencies</span>
+                      </div>
+                      <div className="flex items-start space-x-2 text-xs sm:text-sm text-slate-200">
+                        <CheckCircle2 size={16} className="text-sky-400 shrink-0 mt-0.5" />
+                        <span>Workplace Scenario Simulations placing students in real decisions</span>
+                      </div>
+                      <div className="flex items-start space-x-2 text-xs sm:text-sm text-slate-200">
+                        <CheckCircle2 size={16} className="text-sky-400 shrink-0 mt-0.5" />
+                        <span>Zero-Cloud local persistence with Ollama inference pipelines</span>
+                      </div>
                     </div>
 
-                    {/* Tech Tags */}
-                    <div className="flex flex-wrap gap-2 mt-6">
-                      {p.technologies.map((t) => (
-                        <span key={t} className="px-3 py-1 rounded-lg bg-[#05080D] border border-white/10 text-xs font-mono text-[#8FC9F5]">
+                    {/* Individual Role Pill */}
+                    <div className="inline-flex items-center space-x-2 px-3 py-1.5 rounded-lg bg-[#080E1A] border border-slate-700 text-xs font-mono text-slate-300">
+                      <UserCheck size={14} className="text-sky-400" />
+                      <span><strong>Role:</strong> Lead Frontend Engineer &amp; System Co-Architect</span>
+                    </div>
+
+                    {/* Tech Stack Pills */}
+                    <div className="flex flex-wrap gap-2 pt-1">
+                      {(p.techStack || p.technologies || []).map((t) => (
+                        <span key={t} className="px-3 py-1 rounded-md bg-[#080E1A] border border-slate-700 text-xs font-mono text-white">
                           {t}
                         </span>
                       ))}
                     </div>
 
-                    {/* Buttons */}
-                    <div className="mt-8 pt-6 border-t border-white/10 flex flex-wrap items-center justify-between gap-4">
+                    {/* Action Buttons */}
+                    <div className="pt-4 border-t border-slate-800 flex flex-wrap items-center justify-between gap-4">
                       <div className="flex items-center space-x-3">
                         <a
                           href={p.githubUrl}
                           target="_blank"
                           rel="noopener noreferrer"
                           onClick={() => audioSystem.playClick()}
-                          className="inline-flex items-center space-x-2 px-4 py-2.5 rounded-xl bg-[#05080D] border border-[#00A3E0]/40 hover:border-[#00A3E0] text-xs font-mono text-[#F4F7FA] hover:text-[#00A3E0] transition-colors"
+                          className="inline-flex items-center space-x-2 px-4 py-2.5 rounded-xl bg-[#080E1A] border border-slate-700 hover:border-sky-400 text-xs font-mono text-white hover:text-sky-300 transition-all shadow-md font-semibold"
                         >
                           <Github size={15} />
                           <span>GITHUB REPO</span>
@@ -146,7 +190,7 @@ export default function Projects() {
                             target="_blank"
                             rel="noopener noreferrer"
                             onClick={() => audioSystem.playClick()}
-                            className="inline-flex items-center space-x-2 px-4 py-2.5 rounded-xl bg-[#1769AA]/30 border border-[#00A3E0]/60 hover:bg-[#1769AA]/60 text-xs font-mono text-[#8FC9F5] hover:text-white transition-all shadow-[0_0_20px_rgba(0,163,224,0.4)]"
+                            className="inline-flex items-center space-x-2 px-4 py-2.5 rounded-xl bg-blue-900/30 border border-sky-400/50 hover:bg-blue-900/50 text-xs font-mono text-sky-200 hover:text-white transition-all shadow-sm"
                           >
                             <ExternalLink size={14} />
                             <span>{p.demoLabel || "LIVE DEMO"}</span>
@@ -156,67 +200,11 @@ export default function Projects() {
 
                       <button
                         onClick={() => handleOpenDetail(p)}
-                        className="inline-flex items-center space-x-1.5 text-xs font-mono text-[#00A3E0] hover:text-[#8FC9F5] font-semibold transition-colors"
+                        className="inline-flex items-center space-x-1.5 text-xs font-mono text-sky-400 hover:text-sky-300 font-bold transition-colors"
                       >
                         <span>FULL SPECIFICATION</span>
                         <ChevronRight size={15} />
                       </button>
-                    </div>
-                  </div>
-
-                  {/* Right Interactive Telemetry Radar */}
-                  <div className="lg:col-span-5">
-                    <div className="p-6 rounded-2xl bg-[#05080D]/95 border border-[#00A3E0]/30 shadow-inner relative overflow-hidden font-mono">
-                      <div className="flex items-center justify-between pb-3 border-b border-white/10 text-xs text-[#8793A3]">
-                        <span className="flex items-center space-x-2">
-                          <Activity size={14} className="text-[#00A3E0]" />
-                          <span>AI STREAM EVALUATION</span>
-                        </span>
-                        <span className="text-[#00A3E0]">GEMMA 4 RUNNING</span>
-                      </div>
-
-                      {/* Interactive Radar Telemetry Bars */}
-                      <div className="mt-5 space-y-3">
-                        <div>
-                          <div className="flex justify-between text-[11px] mb-1">
-                            <span className="text-[#F4F7FA]">Science PCM / Technical Logic</span>
-                            <span className="text-[#00A3E0]">94% Match</span>
-                          </div>
-                          <div className="w-full h-1.5 bg-[#0B1625] rounded-full overflow-hidden">
-                            <div className="w-[94%] h-full bg-gradient-to-r from-[#1769AA] to-[#00A3E0]" />
-                          </div>
-                        </div>
-
-                        <div>
-                          <div className="flex justify-between text-[11px] mb-1">
-                            <span className="text-[#F4F7FA]">AI &amp; Computational Systems</span>
-                            <span className="text-[#8FC9F5]">91% Match</span>
-                          </div>
-                          <div className="w-full h-1.5 bg-[#0B1625] rounded-full overflow-hidden">
-                            <div className="w-[91%] h-full bg-gradient-to-r from-[#00A3E0] to-[#8FC9F5]" />
-                          </div>
-                        </div>
-
-                        <div>
-                          <div className="flex justify-between text-[11px] mb-1">
-                            <span className="text-[#F4F7FA]">Workplace Scenario Simulation</span>
-                            <span className="text-white">Active</span>
-                          </div>
-                          <div className="w-full h-1.5 bg-[#0B1625] rounded-full overflow-hidden">
-                            <div className="w-[85%] h-full bg-gradient-to-r from-[#00205B] to-[#1769AA]" />
-                          </div>
-                        </div>
-                      </div>
-
-                      {/* Contribution Box */}
-                      <div className="mt-6 p-4 rounded-xl bg-[#0B1625] border border-[#00A3E0]/20">
-                        <span className="text-[10px] text-[#00A3E0] uppercase tracking-wider block mb-1">
-                          SANDEEP'S CONTRIBUTION
-                        </span>
-                        <p className="text-xs text-[#8793A3] font-sans leading-relaxed">
-                          {p.contribution}
-                        </p>
-                      </div>
                     </div>
                   </div>
                 </div>
@@ -225,117 +213,143 @@ export default function Projects() {
           })()}
 
           {/* ============================================================== */}
-          {/* PROJECT 02: GHOSTCODE — CODE ARCHAEOLOGY TERMINAL COCKPIT */}
+          {/* PROJECT 02: GHOSTCODE (EXACT MATCH TO USER'S SCREENSHOT) */}
           {/* ============================================================== */}
           {(() => {
             const p = projects[1];
             return (
               <motion.div
-                initial={{ opacity: 0, y: 40 }}
+                initial={{ opacity: 0, y: 35 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
-                transition={{ duration: 0.8 }}
-                className="group relative rounded-3xl bg-gradient-to-bl from-[#05080D]/95 via-[#0B1625]/90 to-[#05080D]/95 border border-[#8FC9F5]/30 hover:border-[#8FC9F5]/70 transition-all duration-500 overflow-hidden shadow-2xl p-6 sm:p-10 lg:p-12"
+                transition={{ duration: 0.7 }}
+                className="group relative rounded-3xl bg-gradient-to-br from-[#101D33]/95 via-[#0D1728]/95 to-[#101D33]/95 border border-sky-500/30 hover:border-sky-400/70 transition-all duration-300 overflow-hidden shadow-2xl p-6 sm:p-10"
               >
                 {/* Top Racing Stripe Accent */}
-                <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-[#8FC9F5] via-[#1769AA] to-[#00A3E0]" />
+                <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-sky-400 via-blue-600 to-sky-300 shadow-[0_0_15px_rgba(56,189,248,0.5)]" />
 
-                <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
-                  {/* Left Interactive IDE Terminal Preview */}
+                <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                  
+                  {/* Left Interactive IDE Terminal Preview (EXACT USER SCREENSHOT) */}
                   <div className="lg:col-span-5 order-2 lg:order-1">
-                    <div className="p-5 rounded-2xl bg-[#05080D] border border-white/10 font-mono text-xs shadow-2xl relative">
+                    <div className="p-5 rounded-2xl bg-[#080E1A] border border-slate-700/80 font-mono text-xs shadow-2xl relative">
                       {/* Window Controls */}
-                      <div className="flex items-center justify-between pb-3 border-b border-white/10 text-[11px] text-[#8793A3]">
+                      <div className="flex items-center justify-between pb-3 border-b border-slate-800 text-[11px] text-slate-300">
                         <div className="flex space-x-1.5">
-                          <span className="w-2.5 h-2.5 rounded-full bg-[#1769AA]" />
-                          <span className="w-2.5 h-2.5 rounded-full bg-[#8793A3]" />
-                          <span className="w-2.5 h-2.5 rounded-full bg-[#00A3E0]" />
+                          <span className="w-2.5 h-2.5 rounded-full bg-red-400/80" />
+                          <span className="w-2.5 h-2.5 rounded-full bg-amber-400/80" />
+                          <span className="w-2.5 h-2.5 rounded-full bg-emerald-400/80" />
                         </div>
-                        <span className="text-[#8FC9F5]">legacy_resurrect.py (AST)</span>
+                        <span className="text-sky-300">legacy_resurrect.py (AST)</span>
                       </div>
 
                       {/* Code Snippet */}
                       <div className="mt-4 space-y-1.5 text-[11px] leading-relaxed">
-                        <div className="text-[#8793A3]"># 1. Python 2 Legacy Detected</div>
+                        <div className="text-slate-400"># 1. Python 2 Legacy Detected</div>
                         <div className="text-red-400">- for i in xrange(100): print i</div>
-                        <div className="text-[#8793A3]"># 2. Gemma 4 AST Modernization</div>
+                        <div className="text-slate-400"># 2. Gemma 4 AST Modernization</div>
                         <div className="text-emerald-400">+ for i in range(100): print(i)</div>
-                        <div className="mt-3 text-[10px] text-[#8793A3]">
+                        <div className="mt-3 text-[10px] text-slate-300">
                           ✓ Static Metrics: 0 Cloud Transmission
                         </div>
-                        <div className="text-[10px] text-[#00A3E0]">
+                        <div className="text-[10px] text-sky-400">
                           ✓ Local Ollama Port: 11434 Connected
                         </div>
                       </div>
 
-                      <div className="mt-4 pt-3 border-t border-white/5 flex items-center justify-between text-[10px] text-[#8793A3]">
+                      <div className="mt-4 pt-3 border-t border-slate-800 flex items-center justify-between text-[10px] text-slate-400 font-mono">
                         <span>AST PARSER: PYTHON 3.12</span>
-                        <span className="text-[#8FC9F5]">SANDBOXED</span>
+                        <span className="text-sky-300 font-bold">SANDBOXED</span>
                       </div>
                     </div>
                   </div>
 
-                  {/* Right Project Description */}
-                  <div className="lg:col-span-7 order-1 lg:order-2">
-                    <div className="flex items-center space-x-3 mb-3">
-                      <span className="font-condensed text-4xl sm:text-5xl font-black text-[#8FC9F5] tracking-tighter">
+                  {/* Right Content */}
+                  <div className="lg:col-span-7 order-1 lg:order-2 space-y-4">
+                    <div className="flex flex-wrap items-center gap-2.5">
+                      <span className="font-condensed text-4xl sm:text-5xl font-black text-sky-400 tracking-tighter">
                         {p.number}
                       </span>
-                      <span className="w-1.5 h-1.5 rounded-full bg-white/20" />
-                      <span className="font-mono text-xs px-3 py-1 rounded-full bg-[#8FC9F5]/15 text-[#8FC9F5] border border-[#8FC9F5]/30">
+                      <span className="w-1.5 h-1.5 rounded-full bg-slate-600" />
+                      <span className="font-mono text-xs px-3 py-1 rounded-full bg-blue-900/40 text-sky-300 border border-sky-400/30 font-semibold">
                         {p.modelCode}
                       </span>
-                      <span className="font-mono text-xs text-[#8793A3] uppercase">
+                      <span className="font-mono text-xs text-slate-400 uppercase">
                         {p.category}
                       </span>
                     </div>
 
-                    <h3 className="font-condensed text-4xl sm:text-6xl font-black text-white uppercase tracking-tight">
+                    <h3 className="font-condensed text-4xl sm:text-5xl font-black text-white uppercase tracking-tight">
                       {p.title}
                     </h3>
-                    <p className="text-sm sm:text-base font-medium text-[#8FC9F5] font-display mt-1">
+                    <p className="text-sm sm:text-base font-semibold text-sky-300 font-display">
                       {p.tagline}
                     </p>
 
-                    <p className="text-xs sm:text-sm text-[#8793A3] mt-5 leading-relaxed font-light max-w-xl">
-                      {p.summary}
+                    <p className="text-sm text-slate-200 leading-relaxed font-normal">
+                      A privacy-centric, local-first code archaeology workspace. Developers paste legacy source or upload files up to 100KB to generate plain-language explanations, structural breakdowns, and safe modernization without cloud leakage.
                     </p>
 
                     {/* Features list */}
-                    <div className="mt-6 space-y-2.5">
-                      {p.features.slice(0, 3).map((feat, i) => (
-                        <div key={i} className="flex items-start space-x-2.5 text-xs sm:text-sm text-[#F4F7FA]/90">
-                          <CheckCircle2 size={16} className="text-[#8FC9F5] shrink-0 mt-0.5" />
-                          <span>{feat}</span>
-                        </div>
-                      ))}
+                    <div className="space-y-2 pt-1">
+                      <div className="flex items-start space-x-2 text-xs sm:text-sm text-slate-200">
+                        <CheckCircle2 size={16} className="text-sky-400 shrink-0 mt-0.5" />
+                        <span>Code Resurrection: summaries, function breakdown, and evidence-based legacy notes</span>
+                      </div>
+                      <div className="flex items-start space-x-2 text-xs sm:text-sm text-slate-200">
+                        <CheckCircle2 size={16} className="text-sky-400 shrink-0 mt-0.5" />
+                        <span>Code Archaeologist: execution flow, dependencies, and maintainability heuristics</span>
+                      </div>
+                      <div className="flex items-start space-x-2 text-xs sm:text-sm text-slate-200">
+                        <CheckCircle2 size={16} className="text-sky-400 shrink-0 mt-0.5" />
+                        <span>Modernization Lab: AI-guided modern refactoring with unexecuted sandboxing</span>
+                      </div>
                     </div>
 
-                    {/* Tech Tags */}
-                    <div className="flex flex-wrap gap-2 mt-6">
-                      {p.technologies.map((t) => (
-                        <span key={t} className="px-3 py-1 rounded-lg bg-[#05080D] border border-white/10 text-xs font-mono text-[#8FC9F5]">
+                    {/* Individual Role Pill */}
+                    <div className="inline-flex items-center space-x-2 px-3 py-1.5 rounded-lg bg-[#080E1A] border border-slate-700 text-xs font-mono text-slate-300">
+                      <UserCheck size={14} className="text-sky-400" />
+                      <span><strong>Role:</strong> Sole Creator &amp; Lead Engineer — Python AST &amp; UI Architecture</span>
+                    </div>
+
+                    {/* Tech Stack Pills */}
+                    <div className="flex flex-wrap gap-2 pt-1">
+                      {(p.techStack || p.technologies || []).map((t) => (
+                        <span key={t} className="px-3 py-1 rounded-md bg-[#080E1A] border border-slate-700 text-xs font-mono text-white">
                           {t}
                         </span>
                       ))}
                     </div>
 
-                    {/* Buttons */}
-                    <div className="mt-8 pt-6 border-t border-white/10 flex flex-wrap items-center justify-between gap-4">
-                      <a
-                        href={p.githubUrl}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        onClick={() => audioSystem.playClick()}
-                        className="inline-flex items-center space-x-2 px-4 py-2.5 rounded-xl bg-[#05080D] border border-[#8FC9F5]/40 hover:border-[#8FC9F5] text-xs font-mono text-[#F4F7FA] hover:text-[#8FC9F5] transition-colors"
-                      >
-                        <Github size={15} />
-                        <span>GITHUB REPO</span>
-                      </a>
+                    {/* Action Buttons */}
+                    <div className="pt-4 border-t border-slate-800 flex flex-wrap items-center justify-between gap-4">
+                      <div className="flex items-center space-x-3">
+                        <a
+                          href={p.githubUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          onClick={() => audioSystem.playClick()}
+                          className="inline-flex items-center space-x-2 px-4 py-2.5 rounded-xl bg-[#080E1A] border border-slate-700 hover:border-sky-400 text-xs font-mono text-white hover:text-sky-300 transition-all shadow-md font-semibold"
+                        >
+                          <Github size={15} />
+                          <span>GITHUB REPO</span>
+                        </a>
+
+                        <a
+                          href={p.documentationUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          onClick={() => audioSystem.playClick()}
+                          className="inline-flex items-center space-x-2 px-4 py-2.5 rounded-xl bg-blue-900/30 border border-sky-400/50 hover:bg-blue-900/50 text-xs font-mono text-sky-200 hover:text-white transition-all shadow-sm"
+                        >
+                          <BookOpen size={14} />
+                          <span>DOCUMENTATION</span>
+                        </a>
+                      </div>
 
                       <button
                         onClick={() => handleOpenDetail(p)}
-                        className="inline-flex items-center space-x-1.5 text-xs font-mono text-[#8FC9F5] hover:text-white font-semibold transition-colors"
+                        className="inline-flex items-center space-x-1.5 text-xs font-mono text-sky-400 hover:text-sky-300 font-bold transition-colors"
                       >
                         <span>FULL SPECIFICATION</span>
                         <ChevronRight size={15} />
@@ -348,238 +362,258 @@ export default function Projects() {
           })()}
 
           {/* ============================================================== */}
-          {/* PROJECT 03: LIFELINK AI — HIGH-URGENCY MULTI-ROLE COMMAND RADAR */}
+          {/* PROJECT 03: LIFELINK AI */}
           {/* ============================================================== */}
           {(() => {
             const p = projects[2];
             return (
               <motion.div
-                initial={{ opacity: 0, y: 40 }}
+                initial={{ opacity: 0, y: 35 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
-                transition={{ duration: 0.8 }}
-                className="group relative rounded-3xl bg-gradient-to-br from-[#0B1625]/90 via-[#05080D]/95 to-[#0B1625]/70 border border-[#00A3E0]/30 hover:border-[#8FC9F5]/70 transition-all duration-500 overflow-hidden shadow-2xl p-6 sm:p-10 lg:p-12"
+                transition={{ duration: 0.7 }}
+                className="group relative rounded-3xl bg-gradient-to-br from-[#101D33]/95 via-[#0D1728]/95 to-[#101D33]/95 border border-sky-500/30 hover:border-sky-400/70 transition-all duration-300 overflow-hidden shadow-2xl p-6 sm:p-10"
               >
                 {/* Top Racing Stripe Accent */}
-                <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-[#00A3E0] via-[#1769AA] to-[#8FC9F5]" />
+                <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-sky-400 via-blue-600 to-sky-300 shadow-[0_0_15px_rgba(56,189,248,0.5)]" />
 
-                <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
-                  {/* Left Editorial Info */}
-                  <div className="lg:col-span-7">
-                    <div className="flex items-center space-x-3 mb-3">
-                      <span className="font-condensed text-4xl sm:text-5xl font-black text-[#8FC9F5] tracking-tighter">
+                <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                  
+                  {/* Left Interactive IDE Terminal Preview */}
+                  <div className="lg:col-span-5 order-2 lg:order-1">
+                    <div className="p-5 rounded-2xl bg-[#080E1A] border border-slate-700/80 font-mono text-xs shadow-2xl relative">
+                      {/* Window Controls */}
+                      <div className="flex items-center justify-between pb-3 border-b border-slate-800 text-[11px] text-slate-300">
+                        <div className="flex space-x-1.5">
+                          <span className="w-2.5 h-2.5 rounded-full bg-red-400/80" />
+                          <span className="w-2.5 h-2.5 rounded-full bg-amber-400/80" />
+                          <span className="w-2.5 h-2.5 rounded-full bg-emerald-400/80" />
+                        </div>
+                        <span className="text-sky-300">lifelink_dispatch.json (Realtime)</span>
+                      </div>
+
+                      {/* Code Snippet */}
+                      <div className="mt-4 space-y-2 text-[11px] leading-relaxed">
+                        <div className="text-slate-400"># 1. Live Emergency Severity Assessment</div>
+                        <div className="text-amber-300">&gt; triage_severity: "CRITICAL" [Score: 0.94]</div>
+                        <div className="text-slate-400"># 2. Bed Routing &amp; Ambulance Dispatch</div>
+                        <div className="text-emerald-400">+ dispatch_nearest_hospital(distance="3.2 km")</div>
+                        <div className="text-slate-300">✓ Volunteer Network: 2 Responders Assigned</div>
+                        <div className="text-sky-400">✓ Firestore Sync Latency: 14ms (Sub-Second)</div>
+                      </div>
+
+                      <div className="mt-4 pt-3 border-t border-slate-800 flex items-center justify-between text-[10px] text-slate-400 font-mono">
+                        <span>ENGINE: GROQ LLM + FIRESTORE</span>
+                        <span className="text-sky-300 font-bold">REALTIME SYNC</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  {/* Right Content */}
+                  <div className="lg:col-span-7 order-1 lg:order-2 space-y-4">
+                    <div className="flex flex-wrap items-center gap-2.5">
+                      <span className="font-condensed text-4xl sm:text-5xl font-black text-sky-400 tracking-tighter">
                         {p.number}
                       </span>
-                      <span className="w-1.5 h-1.5 rounded-full bg-white/20" />
-                      <span className="font-mono text-xs px-3 py-1 rounded-full bg-[#00A3E0]/15 text-[#8FC9F5] border border-[#00A3E0]/30">
+                      <span className="w-1.5 h-1.5 rounded-full bg-slate-600" />
+                      <span className="font-mono text-xs px-3 py-1 rounded-full bg-blue-900/40 text-sky-300 border border-sky-400/30 font-semibold">
                         {p.modelCode}
                       </span>
-                      <span className="font-mono text-xs text-[#8793A3] uppercase">
+                      <span className="font-mono text-xs text-slate-400 uppercase">
                         {p.category}
                       </span>
                     </div>
 
-                    <h3 className="font-condensed text-4xl sm:text-6xl font-black text-white uppercase tracking-tight">
+                    <h3 className="font-condensed text-4xl sm:text-5xl font-black text-white uppercase tracking-tight">
                       {p.title}
                     </h3>
-                    <p className="text-sm sm:text-base font-medium text-[#8FC9F5] font-display mt-1">
+                    <p className="text-sm sm:text-base font-semibold text-sky-300 font-display">
                       {p.tagline}
                     </p>
 
-                    <p className="text-xs sm:text-sm text-[#8793A3] mt-5 leading-relaxed font-light max-w-xl">
-                      {p.summary}
+                    <p className="text-sm text-slate-200 leading-relaxed font-normal">
+                      An emergency response network uniting 6 key stakeholders—Patients, Hospitals, Ambulance Drivers, Volunteers, Families, and Dispatchers—powered by live AI triage and real-time database synchronization.
                     </p>
 
                     {/* Features list */}
-                    <div className="mt-6 space-y-2.5">
-                      {p.features.slice(0, 3).map((feat, i) => (
-                        <div key={i} className="flex items-start space-x-2.5 text-xs sm:text-sm text-[#F4F7FA]/90">
-                          <CheckCircle2 size={16} className="text-[#00A3E0] shrink-0 mt-0.5" />
-                          <span>{feat}</span>
-                        </div>
-                      ))}
+                    <div className="space-y-2 pt-1">
+                      <div className="flex items-start space-x-2 text-xs sm:text-sm text-slate-200">
+                        <CheckCircle2 size={16} className="text-sky-400 shrink-0 mt-0.5" />
+                        <span>AI Emergency Severity Detection via low-latency Groq LLM inference</span>
+                      </div>
+                      <div className="flex items-start space-x-2 text-xs sm:text-sm text-slate-200">
+                        <CheckCircle2 size={16} className="text-sky-400 shrink-0 mt-0.5" />
+                        <span>Sub-second hospital bed distance recommendation with triage reasoning</span>
+                      </div>
+                      <div className="flex items-start space-x-2 text-xs sm:text-sm text-slate-200">
+                        <CheckCircle2 size={16} className="text-sky-400 shrink-0 mt-0.5" />
+                        <span>Real-time synchronized status timeline across 6 stakeholder dashboards</span>
+                      </div>
                     </div>
 
-                    {/* Tech Tags */}
-                    <div className="flex flex-wrap gap-2 mt-6">
-                      {p.technologies.map((t) => (
-                        <span key={t} className="px-3 py-1 rounded-lg bg-[#05080D] border border-white/10 text-xs font-mono text-[#8FC9F5]">
+                    {/* Individual Role Pill */}
+                    <div className="inline-flex items-center space-x-2 px-3 py-1.5 rounded-lg bg-[#080E1A] border border-slate-700 text-xs font-mono text-slate-300">
+                      <UserCheck size={14} className="text-sky-400" />
+                      <span><strong>Role:</strong> Core Frontend &amp; Emergency State Workflow Developer (5-Member Sprint)</span>
+                    </div>
+
+                    {/* Tech Stack Pills */}
+                    <div className="flex flex-wrap gap-2 pt-1">
+                      {(p.techStack || p.technologies || []).map((t) => (
+                        <span key={t} className="px-3 py-1 rounded-md bg-[#080E1A] border border-slate-700 text-xs font-mono text-white">
                           {t}
                         </span>
                       ))}
                     </div>
 
-                    {/* Buttons */}
-                    <div className="mt-8 pt-6 border-t border-white/10 flex flex-wrap items-center justify-between gap-4">
-                      <a
-                        href={p.githubUrl}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        onClick={() => audioSystem.playClick()}
-                        className="inline-flex items-center space-x-2 px-4 py-2.5 rounded-xl bg-[#05080D] border border-[#00A3E0]/40 hover:border-[#8FC9F5] text-xs font-mono text-[#F4F7FA] hover:text-[#00A3E0] transition-colors"
-                      >
-                        <Github size={15} />
-                        <span>GITHUB REPO</span>
-                      </a>
+                    {/* Action Buttons */}
+                    <div className="pt-4 border-t border-slate-800 flex flex-wrap items-center justify-between gap-4">
+                      <div className="flex items-center space-x-3">
+                        <a
+                          href={p.githubUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          onClick={() => audioSystem.playClick()}
+                          className="inline-flex items-center space-x-2 px-4 py-2.5 rounded-xl bg-[#080E1A] border border-slate-700 hover:border-sky-400 text-xs font-mono text-white hover:text-sky-300 transition-all shadow-md font-semibold"
+                        >
+                          <Github size={15} />
+                          <span>GITHUB REPO</span>
+                        </a>
+
+                        <a
+                          href={p.documentationUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          onClick={() => audioSystem.playClick()}
+                          className="inline-flex items-center space-x-2 px-4 py-2.5 rounded-xl bg-blue-900/30 border border-sky-400/50 hover:bg-blue-900/50 text-xs font-mono text-sky-200 hover:text-white transition-all shadow-sm"
+                        >
+                          <BookOpen size={14} />
+                          <span>DOCUMENTATION</span>
+                        </a>
+                      </div>
 
                       <button
                         onClick={() => handleOpenDetail(p)}
-                        className="inline-flex items-center space-x-1.5 text-xs font-mono text-[#8FC9F5] hover:text-white font-semibold transition-colors"
+                        className="inline-flex items-center space-x-1.5 text-xs font-mono text-sky-400 hover:text-sky-300 font-bold transition-colors"
                       >
                         <span>FULL SPECIFICATION</span>
                         <ChevronRight size={15} />
                       </button>
                     </div>
                   </div>
-
-                  {/* Right Emergency 6-Role Command Monitor */}
-                  <div className="lg:col-span-5">
-                    <div className="p-6 rounded-2xl bg-[#05080D]/95 border border-[#00A3E0]/30 shadow-inner font-mono text-xs">
-                      <div className="flex items-center justify-between pb-3 border-b border-white/10 text-[11px] text-[#8793A3]">
-                        <span className="flex items-center space-x-2">
-                          <span className="w-2 h-2 rounded-full bg-[#00A3E0] animate-ping" />
-                          <span className="text-white font-bold">LIVE TRIAGE RADAR</span>
-                        </span>
-                        <span className="text-[#8FC9F5]">SUB-SECOND GROQ</span>
-                      </div>
-
-                      <div className="mt-4 space-y-2.5 text-[11px]">
-                        <div className="p-2.5 rounded-lg bg-[#0B1625] flex justify-between items-center border border-white/5">
-                          <span>PUBLIC USER SOS</span>
-                          <span className="text-[#00A3E0]">QR MEDICAL ID</span>
-                        </div>
-                        <div className="p-2.5 rounded-lg bg-[#0B1625] flex justify-between items-center border border-white/5">
-                          <span>HOSPITAL ER</span>
-                          <span className="text-emerald-400">BED CAPACITY MATCH</span>
-                        </div>
-                        <div className="p-2.5 rounded-lg bg-[#0B1625] flex justify-between items-center border border-white/5">
-                          <span>AMBULANCE DISPATCH</span>
-                          <span className="text-amber-400">ROUTE DISPATCH</span>
-                        </div>
-                      </div>
-
-                      <div className="mt-5 p-3 rounded-xl bg-[#0B1625] border border-[#00A3E0]/20">
-                        <span className="text-[10px] text-[#00A3E0] uppercase tracking-wider block mb-1">
-                          COLLABORATIVE SPRINT
-                        </span>
-                        <p className="text-xs text-[#8793A3] font-sans leading-relaxed">
-                          {p.contribution}
-                        </p>
-                      </div>
-                    </div>
-                  </div>
                 </div>
               </motion.div>
             );
           })()}
-
         </div>
       </div>
 
-      {/* DETAILED PROJECT MODAL DRAWER */}
+      {/* FULL SPECIFICATION MODAL (FOR DEEP TECHNICAL RUBRIC EVALUATION) */}
       <AnimatePresence>
         {selectedProject && (
-          <div className="fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-6 md:p-10 bg-black/85 backdrop-blur-2xl">
+          <div className="fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-6 bg-slate-950/80 backdrop-blur-md">
             <motion.div
-              initial={{ opacity: 0, scale: 0.94, y: 20 }}
+              initial={{ opacity: 0, scale: 0.95, y: 20 }}
               animate={{ opacity: 1, scale: 1, y: 0 }}
-              exit={{ opacity: 0, scale: 0.94, y: 20 }}
-              transition={{ duration: 0.3 }}
-              className="relative w-full max-w-3xl max-h-[90vh] overflow-y-auto bg-[#05080D] border border-[#00A3E0]/60 rounded-3xl p-6 sm:p-10 shadow-[0_0_90px_rgba(0,163,224,0.35)] text-[#F4F7FA]"
+              exit={{ opacity: 0, scale: 0.95, y: 20 }}
+              transition={{ duration: 0.2 }}
+              className="relative w-full max-w-4xl max-h-[90vh] overflow-y-auto rounded-3xl bg-[#0B1424] border border-sky-500/40 p-6 sm:p-10 shadow-2xl space-y-6 text-left"
             >
               {/* Close Button */}
               <button
                 onClick={handleCloseDetail}
-                className="absolute top-6 right-6 p-2 rounded-full bg-[#0B1625] border border-white/10 hover:border-[#00A3E0] text-[#8793A3] hover:text-white transition-colors"
+                className="absolute top-6 right-6 p-2 rounded-xl bg-slate-900 border border-slate-700 text-slate-300 hover:text-white transition-colors"
               >
-                <X size={18} />
+                <X size={20} />
               </button>
 
-              {/* Modal Header */}
-              <div className="flex items-center space-x-3 mb-2 font-mono text-xs text-[#00A3E0]">
-                <span>PROJECT {selectedProject.number}</span>
-                <span>•</span>
-                <span>{selectedProject.modelCode}</span>
-              </div>
-              <h3 className="font-condensed text-4xl sm:text-5xl font-black text-white uppercase mb-2">
-                {selectedProject.title}
-              </h3>
-              <p className="text-sm text-[#8FC9F5] font-mono mb-6">
-                {selectedProject.tagline}
-              </p>
-
-              {/* Problem Solved */}
-              <div className="mb-6 p-5 rounded-2xl bg-[#0B1625]/80 border border-white/10">
-                <span className="font-mono text-xs text-[#00A3E0] uppercase block mb-1">
-                  PROBLEM STATEMENT &amp; PURPOSE
+              <div className="flex items-center space-x-3 pb-3 border-b border-slate-800">
+                <span className="font-condensed text-4xl font-black text-sky-400">
+                  {selectedProject.number}
                 </span>
-                <p className="text-xs sm:text-sm text-[#8793A3] leading-relaxed">
-                  {selectedProject.problemSolved}
-                </p>
-              </div>
-
-              {/* Key Features List */}
-              <div className="mb-6">
-                <span className="font-mono text-xs text-[#8FC9F5] uppercase tracking-wider block mb-3">
-                  COMPLETE FEATURE SUITE
-                </span>
-                <div className="space-y-2.5">
-                  {selectedProject.features.map((feat, idx) => (
-                    <div key={idx} className="flex items-start space-x-2.5 text-xs sm:text-sm text-[#F4F7FA]/90">
-                      <CheckCircle2 size={16} className="text-[#00A3E0] shrink-0 mt-0.5" />
-                      <span>{feat}</span>
-                    </div>
-                  ))}
+                <div>
+                  <h3 className="font-condensed font-black text-3xl text-white uppercase">
+                    {selectedProject.title} — TECHNICAL SPECIFICATION
+                  </h3>
+                  <span className="font-mono text-xs text-sky-400 font-semibold">
+                    {selectedProject.modelCode} • {selectedProject.category}
+                  </span>
                 </div>
               </div>
 
-              {/* Confirmed Contribution */}
-              <div className="mb-6 p-5 rounded-2xl bg-gradient-to-r from-[#1769AA]/25 to-[#0B1625] border border-[#1769AA]/40">
-                <span className="font-mono text-xs text-[#00A3E0] uppercase block mb-1">
-                  AUTHENTIC DEVELOPER CONTRIBUTION
-                </span>
-                <p className="text-xs sm:text-sm text-[#F4F7FA] leading-relaxed">
-                  {selectedProject.contribution}
-                </p>
-              </div>
-
-              {/* Technologies */}
-              <div className="mb-8">
-                <span className="font-mono text-xs text-[#8793A3] uppercase block mb-2">
-                  FULL TECHNOLOGY STACK
-                </span>
-                <div className="flex flex-wrap gap-2">
-                  {selectedProject.technologies.map((t) => (
-                    <span key={t} className="px-3 py-1 rounded-lg bg-[#0B1625] border border-white/10 text-xs font-mono text-[#8FC9F5]">
-                      {t}
-                    </span>
-                  ))}
+              {/* Rubric Breakdown */}
+              <div className="space-y-6 text-sm">
+                <div className="p-5 rounded-2xl bg-[#080E1A] border border-slate-800 space-y-2">
+                  <span className="font-mono text-xs text-sky-400 font-bold uppercase flex items-center space-x-2">
+                    <span className="w-2 h-2 rounded-full bg-sky-400" />
+                    <span>1. PROBLEM STATEMENT</span>
+                  </span>
+                  <p className="text-slate-200 leading-relaxed font-normal">
+                    {selectedProject.problemStatement}
+                  </p>
                 </div>
-              </div>
 
-              {/* Modal Footer Links */}
-              <div className="flex flex-wrap items-center gap-4 pt-4 border-t border-white/10">
-                <a
-                  href={selectedProject.githubUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center space-x-2 px-6 py-3 rounded-xl bg-gradient-to-r from-[#1769AA] to-[#00A3E0] text-white text-xs font-mono tracking-wider font-semibold"
-                >
-                  <Github size={15} />
-                  <span>VIEW ON GITHUB</span>
-                </a>
+                <div className="p-5 rounded-2xl bg-[#080E1A] border border-slate-800 space-y-2">
+                  <span className="font-mono text-xs text-sky-300 font-bold uppercase flex items-center space-x-2">
+                    <Layers size={14} />
+                    <span>2. SOLUTION ARCHITECTURE</span>
+                  </span>
+                  <p className="text-slate-200 leading-relaxed font-normal">
+                    {selectedProject.solutionArchitecture}
+                  </p>
+                </div>
 
-                {selectedProject.demoUrl && (
-                  <a
-                    href={selectedProject.demoUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center space-x-2 px-6 py-3 rounded-xl bg-[#0B1625] border border-[#00A3E0] text-[#8FC9F5] text-xs font-mono tracking-wider hover:bg-[#00A3E0]/20 font-semibold"
-                  >
-                    <ExternalLink size={15} />
-                    <span>{selectedProject.demoLabel || "LIVE DEMO"}</span>
-                  </a>
-                )}
+                <div className="p-5 rounded-2xl bg-[#080E1A] border border-slate-800 space-y-3">
+                  <span className="font-mono text-xs text-white font-bold uppercase flex items-center space-x-2">
+                    <Cpu size={14} className="text-sky-400" />
+                    <span>3. TECH STACK USED</span>
+                  </span>
+                  <div className="flex flex-wrap gap-2">
+                    {(selectedProject.techStack || selectedProject.technologies || []).map(tech => (
+                      <span key={tech} className="px-3 py-1.5 rounded-lg bg-[#101D33] border border-sky-500/30 text-xs font-mono text-white font-semibold">
+                        {tech}
+                      </span>
+                    ))}
+                  </div>
+                </div>
+
+                <div className="p-5 rounded-2xl bg-[#080E1A] border border-slate-800 space-y-2">
+                  <span className="font-mono text-xs text-sky-400 font-bold uppercase flex items-center space-x-2">
+                    <UserCheck size={14} />
+                    <span>4. INDIVIDUAL CONTRIBUTION &amp; ROLE</span>
+                  </span>
+                  <p className="text-slate-200 leading-relaxed font-normal">
+                    {selectedProject.individualContribution}
+                  </p>
+                </div>
+
+                <div className="p-5 rounded-2xl bg-[#080E1A] border border-slate-800 flex flex-wrap items-center justify-between gap-4">
+                  <span className="font-mono text-xs text-sky-300 font-bold uppercase">
+                    5. REPOSITORY &amp; VERIFICATION LINKS
+                  </span>
+                  <div className="flex items-center space-x-3">
+                    <a
+                      href={selectedProject.githubUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center space-x-2 px-4 py-2 rounded-xl bg-slate-900 border border-slate-700 hover:border-sky-400 text-xs font-mono text-white"
+                    >
+                      <Github size={14} />
+                      <span>REPOSITORY</span>
+                      <ExternalLink size={12} />
+                    </a>
+                    <a
+                      href={selectedProject.documentationUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center space-x-2 px-4 py-2 rounded-xl bg-blue-900/40 border border-sky-400/40 text-xs font-mono text-sky-200"
+                    >
+                      <BookOpen size={14} />
+                      <span>DOCUMENTATION</span>
+                      <ExternalLink size={12} />
+                    </a>
+                  </div>
+                </div>
               </div>
             </motion.div>
           </div>

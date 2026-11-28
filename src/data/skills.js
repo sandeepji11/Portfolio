@@ -1,104 +1,96 @@
 export const skillCategories = [
   {
     category: "PROGRAMMING",
-    badge: "ENGINE ARCHITECTURE",
-    description: "Core algorithmic thinking and logic execution.",
+    badge: "CORE ENGINE",
+    description: "Core algorithmic problem solving, mathematical scripting, and software foundations.",
     skills: [
       {
-        name: "Python",
+        name: "Python Programming",
         tag: "Core Language",
-        status: "Active Learning",
-        telemetry: "Foundations & Scripting",
-        notes: "Learning data structures, algorithmic logic, and AI/ML libraries.",
-        level: "Beginner",
+        level: "Applied Experience",
+        telemetry: "Algorithmic & Mathematical Scripting",
+        notes: "Applied across algorithmic problem solving, all 10 S&AI course pull requests, and Python 3 AST parsing in GhostCode.",
+        proofUrl: "https://github.com/S-AI-Projects/numpy-100/pull/92",
+        proofLabel: "View PR #92: Python Assertion Verification",
         icon: "Terminal",
-        highlightColor: "#1769AA"
+        highlightColor: "#38BDF8"
+      }
+    ]
+  },
+  {
+    category: "SCIENTIFIC COMPUTING & LIBRARIES",
+    badge: "DATA & NUMERICAL",
+    description: "Vectorized computation, tensor operations, and automated test-driven verification.",
+    skills: [
+      {
+        name: "NumPy",
+        tag: "Numerical Array Engine",
+        level: "Applied Experience",
+        telemetry: "Vectorized Arrays & Test Verification",
+        notes: "Mastered N-dimensional arrays, tensor contractions, array normalization, and automated assertion testing using numpy.testing.",
+        proofUrl: "https://github.com/S-AI-Projects/numpy-100/pull/96",
+        proofLabel: "View PR #96: Array Normalization & RNG",
+        icon: "Cpu",
+        highlightColor: "#60A5FA"
       }
     ]
   },
   {
     category: "WEB DEVELOPMENT",
-    badge: "CHASSIS & AERODYNAMICS",
-    description: "Building responsive, modern, and accessible user interfaces.",
+    badge: "FRONTEND & UI",
+    description: "Building responsive, modern, and accessible user interfaces and web applications.",
     skills: [
       {
-        name: "HTML5",
-        tag: "Structure",
-        status: "Core Competency",
-        telemetry: "Semantic DOM & Accessibility",
-        notes: "Semantic layouts, structured markup, and web standards.",
-        level: "Beginner",
+        name: "HTML5 & CSS3",
+        tag: "Structure & Styling",
+        level: "Applied Experience",
+        telemetry: "Responsive Layouts & Semantic Markup",
+        notes: "Crafting modern responsive interfaces, accessible semantic hierarchies, and custom motorsport-inspired design systems.",
+        proofUrl: "https://github.com/sandeepji11/Futurix",
+        proofLabel: "View Futurix UI Code",
         icon: "Code",
-        highlightColor: "#8FC9F5"
+        highlightColor: "#38BDF8"
       },
       {
-        name: "CSS3",
-        tag: "Styling & Motion",
-        status: "Active Learning",
-        telemetry: "Flexbox, Grid & Keyframes",
-        notes: "Responsive styling, modern layouts, and fluid transitions.",
-        level: "Beginner",
-        icon: "Palette",
-        highlightColor: "#1769AA"
+        name: "React.js",
+        tag: "Component Architecture",
+        level: "Applied Experience",
+        telemetry: "Reactive State & Component Trees",
+        notes: "Architecting interactive modular component hierarchies, reactive client state, and responsive dashboards in GhostCode and Futurix.",
+        proofUrl: "https://github.com/sandeepji11/GhostCode",
+        proofLabel: "View GhostCode React Architecture",
+        icon: "Laptop",
+        highlightColor: "#60A5FA"
       }
     ]
   },
   {
-    category: "DEVELOPER TOOLS",
-    badge: "TELEMETRY & TOOLCHAIN",
-    description: "Version control, agentic IDEs, and modern development environments.",
+    category: "DEVELOPER TOOLS & VERSION CONTROL",
+    badge: "TOOLCHAIN & COLLABORATION",
+    description: "Git discipline, repository forks, GitHub pull requests, and modern code editors.",
     skills: [
       {
-        name: "Git",
-        tag: "Version Control",
-        status: "Daily Workflow",
-        telemetry: "Branching & Commits",
-        notes: "Tracking revisions, local repositories, and commit discipline.",
-        level: "Beginner",
-        icon: "GitBranch",
-        highlightColor: "#00A3E0"
-      },
-      {
-        name: "GitHub",
-        tag: "Collaboration",
-        status: "Daily Workflow",
-        telemetry: "Remote Repos & Open Source",
-        notes: "Sharing open-source code, repository management, and PRs.",
-        level: "Beginner",
+        name: "Git & GitHub",
+        tag: "Version Control & Collaboration",
+        level: "Applied Daily",
+        telemetry: "Branching, Forks & Pull Requests",
+        notes: "Proficient in commit discipline, branch management, forks, and authoring 10 verified peer-reviewed pull requests to open-source repositories.",
+        proofUrl: "https://github.com/S-AI-Projects/numpy-100/pulls?q=author%3Asandeepji11",
+        proofLabel: "View 10 Authored Pull Requests",
         icon: "FolderGit2",
-        highlightColor: "#F4F7FA"
+        highlightColor: "#38BDF8"
       },
       {
         name: "VS Code",
-        tag: "Editor",
-        status: "Primary IDE",
-        telemetry: "Extensible Workspace",
-        notes: "Code editing, extensions, and integrated terminal workflows.",
-        level: "Beginner",
-        icon: "Laptop",
-        highlightColor: "#1769AA"
-      },
-      {
-        name: "Cursor",
-        tag: "AI Editor",
-        status: "Active Exploration",
-        telemetry: "AI-Assisted Engineering",
-        notes: "Context-aware code completion and intelligent refactoring.",
-        level: "Beginner",
-        icon: "Cpu",
-        highlightColor: "#8FC9F5"
-      },
-      {
-        name: "Google Antigravity",
-        tag: "Agentic Development",
-        status: "Active Exploration",
-        telemetry: "Autonomous Workflows",
-        notes: "Agent-first paired programming and advanced coding assistance.",
-        level: "Beginner",
-        icon: "Compass",
-        highlightColor: "#8FC9F5"
+        tag: "Primary IDE",
+        level: "Daily Workflow",
+        telemetry: "Editor Configurations & Extensions",
+        notes: "Configuring Python virtual environments, linters, Vite development servers, and integrated terminal workflows.",
+        proofUrl: "https://github.com/sandeepji11/GhostCode",
+        proofLabel: "View Project Toolchain",
+        icon: "Terminal",
+        highlightColor: "#60A5FA"
       }
     ]
   }
 ];
-
